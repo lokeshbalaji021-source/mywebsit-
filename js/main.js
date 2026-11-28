@@ -188,11 +188,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!typewriterEl) return;
 
     const roles = [
-      'Responsive Websites',
-      'Semantic HTML5 & Modern CSS3',
+      'Responsive Web Design',
       'JavaScript (ES6+) Applications',
-      'Custom Client Solutions',
-      'Production Cloud Deployments'
+      'Full-Stack & Database Concepts',
+      'Clean UI/UX Engineering',
+      'Live Cloud Deployments'
     ];
 
     let roleIdx = 0;
