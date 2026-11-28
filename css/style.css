@@ -2817,22 +2817,22 @@ body {
     align-self: center;
     justify-self: center;
     width: 100%;
-    max-width: 145px;
+    max-width: 185px;
     min-height: auto;
     margin: 0 auto;
     padding: 0;
   }
 
   .hero-portrait-stage {
-    width: clamp(105px, 28vw, 140px);
-    height: clamp(105px, 28vw, 140px);
-    max-width: 140px;
+    width: clamp(140px, 38vw, 180px);
+    height: clamp(140px, 38vw, 180px);
+    max-width: 180px;
     min-height: auto;
     aspect-ratio: 1 / 1;
     border-radius: 50%;
     overflow: hidden;
-    border: 2.5px solid rgba(245, 158, 11, 0.45);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6), 0 0 18px rgba(245, 158, 11, 0.18);
+    border: 3px solid rgba(245, 158, 11, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65), 0 0 25px rgba(245, 158, 11, 0.22);
     position: relative;
     margin: 0 auto;
     background: #080c16;
@@ -2842,7 +2842,8 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 20%;
+    transform: scale(1.18);
     border-radius: 50%;
     mask-image: none !important;
     -webkit-mask-image: none !important;
@@ -2930,12 +2931,18 @@ body {
   }
 
   .hero-container {
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 0.65rem;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 0.75rem;
+  }
+
+  .hero-badge {
+    font-size: 0.68rem;
+    padding: 0.2rem 0.55rem;
   }
 
   .hero-title {
-    font-size: 1.25rem;
+    font-size: 1.22rem;
+    line-height: 1.2;
   }
 
   .hero-title-sub {
@@ -2943,8 +2950,9 @@ body {
   }
 
   .hero-portrait-stage {
-    width: clamp(95px, 26vw, 120px);
-    height: clamp(95px, 26vw, 120px);
+    width: clamp(130px, 38vw, 160px);
+    height: clamp(130px, 38vw, 160px);
+    max-width: 160px;
   }
 
   .hero-cta-group .btn {
